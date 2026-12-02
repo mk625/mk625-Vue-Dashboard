@@ -16,24 +16,13 @@
 
 <template>
     <div class="base-card">
-        <div class="mB10">
-            <h4 class="f16 txt-t-capital"> {{ title }} </h4>
-        </div>
-        <div class="mB10">
-            <h2 class="f26 fw-sbold"> {{ count }} </h2>
-        </div>
-        <div>
-            <p>
-                {{ description }}
-            </p>
-        </div>
+        
     </div>
 </template>
 
 
 <style scoped>
     .base-card {
-        height: 150px;
         padding: 20px;
         border: 1px solid var(--c-border-default);
         border-radius: 6px;
