@@ -1,3 +1,4 @@
+
 <script setup>
     import { computed } from 'vue'
 
@@ -83,6 +84,7 @@
     }
 </script>
 
+
 <template>
     <span
         v-if="tag === 'button' && closable"
@@ -103,6 +105,7 @@
             </svg>
         </button>
     </span>
+
     <component
         v-else
         :is="tag"
@@ -125,6 +128,7 @@
         </button>
     </component>
 </template>
+
 
 <style scoped lang="scss">
     .status-tag {
