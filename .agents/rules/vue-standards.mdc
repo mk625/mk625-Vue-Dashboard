@@ -1,0 +1,105 @@
+---
+alwaysApply: false
+---
+Vue-style-guide:::
+
+
+# Vue 3 Coding Standards
+
+## 1. Core Principles
+- Follow the official Vue.js Style Guide.
+- Use Vue 3 Composition API.
+- Prefer `<script setup>` syntax.
+- Write clean, readable, maintainable code.
+- Follow existing project architecture.
+- Avoid unnecessary abstractions and duplicated logic.
+
+Reference: https://vuejs.org/style-guide/
+
+## 2. Component Design
+- Use Single File Components (`.vue`).
+- Keep components focused on a single responsibility.
+- Use PascalCase for component filenames.
+- Use multi-word component names.
+- Extract reusable logic into composables.
+- Prefer component composition over complex components.
+
+## 3. Props and Emits
+- Declare props using `defineProps()`.
+- Define prop types and default values.
+- Never mutate props directly.
+- Declare events using `defineEmits()`.
+- Use descriptive event names.
+- Prefer `v-model` for appropriate two-way bindings.
+- Use slots for flexible component composition.
+
+## 4. Reactivity
+- Use `ref()` for primitive reactive values.
+- Use `reactive()` for suitable reactive objects.
+- Use `computed()` for derived values.
+- Use `watch()` only when side effects are necessary.
+- Avoid unnecessary watchers and duplicated state.
+- Use lifecycle hooks only when required.
+
+## 5. Template
+- Keep templates clean and readable.
+- Avoid complex JavaScript expressions in templates.
+- Always provide unique keys for `v-for`.
+- Prefer stable identifiers over array indexes.
+- Never combine `v-if` and `v-for` on the same element.
+- Use semantic HTML.
+- Avoid unnecessary wrapper elements.
+
+## 6. Component Communication
+- Use props for parent-to-child communication.
+- Use emits for child-to-parent communication.
+- Use provide/inject only when appropriate.
+- Use slots for customizable content.
+- Avoid tightly coupled components.
+
+## 7. Lifecycle and DOM
+- Use appropriate lifecycle hooks.
+- Clean up event listeners and subscriptions.
+- Prefer Vue reactivity over direct DOM manipulation.
+- Use template refs when DOM access is necessary.
+
+## 8. Performance
+- Avoid unnecessary reactive state.
+- Use computed properties for derived values.
+- Optimize large lists when necessary.
+- Use async components when appropriate.
+- Avoid premature optimization.
+
+## 9. Reusable Components
+- Design components to be independent and reusable.
+- Provide meaningful props and events.
+- Support relevant variants, sizes, and states.
+- Support disabled and loading states when applicable.
+- Provide sensible default values.
+- Ensure consistent component APIs.
+- Support accessibility and keyboard interactions.
+
+## 10. Code Quality
+- Use descriptive variable and function names.
+- Prefer `const`; use `let` when reassignment is necessary.
+- Avoid `var`.
+- Keep functions small and focused.
+- Remove unused imports and variables.
+- Avoid unnecessary comments.
+- Maintain consistent code formatting.
+
+## 11. Development Rules
+- Inspect existing components before making changes.
+- Reuse existing components and composables.
+- Preserve existing functionality.
+- Avoid modifying unrelated files.
+- Avoid unnecessary dependencies.
+- Verify functionality after implementation.
+
+## Priority
+1. Readability
+2. Reusability
+3. Maintainability
+4. Accessibility
+5. Performance
+6. Consistency

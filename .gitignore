@@ -34,5 +34,4 @@ Thumbs.db
 .eslintcache
 
 # Agent skills (install locally if needed; not part of the app)
-.agents/
 skills-lock.json
